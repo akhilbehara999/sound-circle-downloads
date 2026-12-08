@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 238" role="img" aria-labelledby="title">
+  <title id="title">Sound Circle. One track. Every phone.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#20132d"/><stop offset="1" stop-color="#3b1d40"/></linearGradient>
+    <linearGradient id="vinyl" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffc59d"/><stop offset=".43" stop-color="#ed84b4"/><stop offset="1" stop-color="#9374ef"/></linearGradient>
+    <clipPath id="edge"><rect width="880" height="238" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="880" height="238" fill="url(#bg)"/>
+    <g fill="none" stroke="#faadce" stroke-opacity=".14">
+      <circle cx="830" cy="220" r="105"/><circle cx="830" cy="220" r="135"/><circle cx="830" cy="220" r="165"/>
+      <circle cx="830" cy="220" r="195"/><circle cx="830" cy="220" r="225"/>
+    </g>
+    <circle cx="133" cy="119" r="71" fill="url(#vinyl)"/>
+    <g fill="none" stroke="#ffd4ee" stroke-opacity=".66">
+      <circle cx="133" cy="119" r="64"/><circle cx="133" cy="119" r="56"/><circle cx="133" cy="119" r="47"/>
+      <circle cx="133" cy="119" r="39"/><circle cx="133" cy="119" r="30"/>
+    </g>
+    <circle cx="133" cy="119" r="23" fill="#41234f"/>
+    <circle cx="133" cy="119" r="8" fill="#ffd0b9"/>
+    <g font-family="system-ui, sans-serif">
+      <text x="238" y="77" font-size="14" font-weight="700" letter-spacing="3.2" fill="#e7afd1">LOCAL AUDIO FOR ANDROID</text>
+      <text x="235" y="134" font-size="58" font-weight="800" letter-spacing="-2" fill="#fff6ff">Sound Circle</text>
+      <text x="238" y="173" font-size="24" fill="#e9cbe6">One track. Every phone.</text>
+    </g>
+  </g>
+</svg>
