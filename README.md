@@ -4,20 +4,18 @@
 
 # Sound Circle for Android
 
-Play the same local track on nearby phones on a shared hotspot or Wi-Fi. No account or cloud service required.
+Play music together on a shared hotspot or Wi-Fi. No account or cloud service required.
 
-**[Download signed APK](https://github.com/akhilbehara999/sound-circle-downloads/releases/download/v1.2.1/Sound-Circle-1.2.1.apk)** · **[Release notes](https://github.com/akhilbehara999/sound-circle-downloads/releases/tag/v1.2.1)** · [All releases](https://github.com/akhilbehara999/sound-circle-downloads/releases)
+**[Download signed APK](https://github.com/akhilbehara999/sound-circle-downloads/releases/download/v1.3.0/Sound-Circle-1.3.0.apk)** · **[Release notes](https://github.com/akhilbehara999/sound-circle-downloads/releases/tag/v1.3.0)** · [All releases](https://github.com/akhilbehara999/sound-circle-downloads/releases)
 
-Android 7.0+ · 1.2.1 preview
+Android 7.0+ for local files · Android 10+ host for device-audio sharing · 1.3.0 preview
 
 ## Quick start
 
-1. Connect all phones to the same Wi-Fi or the host’s hotspot.
-2. On one phone, create a room. On the others, tap **Join a room** and scan the QR code or enter the six-digit room code.
-3. On the host, tap **Continue to player → Queue → Play Night Drive sample**, then **Play**.
+1. Connect the phones to the same trusted Wi-Fi or hotspot. Create a room on one phone and join from the others with the QR code or room code.
+2. For a local file, use **Queue → Play Night Drive sample** or choose a file, then tap **Play**.
+3. For live audio, update all phones to 1.3.0. On the host, tap **Share device audio**, approve Android’s permission prompts, then open a media app and press play. Guests stay in Sound Circle. Tap **Stop sharing** when done.
 
-## What’s new in 1.2.1
+Device audio only works with media that permits Android playback capture. It does not stream the host microphone or screen video, and calls are excluded. Guests may hear a delay relative to the host. Only share media you have permission to share, and use a trusted network. Phone-to-phone testing is still pending.
 
-The room code appears first, the QR updates automatically when the network changes, and scanning can retry via room-code discovery if the address is stale. Update both phones for the new QR behavior. Use the manual code for older compatible guests.
-
-The app plays local files, not audio from other apps. Android may ask you to allow installation from your browser or file manager. This repository hosts downloads and instructions only.
+Android may ask you to allow installation from your browser or file manager. This repository hosts downloads and instructions only.
